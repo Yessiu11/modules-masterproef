@@ -1,0 +1,219 @@
+body {
+    background-color: #fdfbd4;
+    font-family: 'Playfair Display', sans-serif;
+}
+
+h1 {
+    color: #CF6DFC;
+}
+
+h2,
+h3 {
+    color: #C1bFFF;
+    border-bottom: 2px solid #C1bFFF;
+}
+
+p, ol, ul {
+    color: #BDB96A;
+}
+
+p :hover {
+    color: #7c7a47;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 15px;
+    margin-top: 0px;
+    margin-right: auto;
+    margin-bottom: 0px;
+    max-width: auto;
+}
+
+nav .items {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+
+}
+
+nav .items li {
+    width: 200px;
+    border-radius: 10px;
+    text-align: center;
+    line-height: 50px;
+    font-size: 24px;
+    margin-left: 15px;
+}
+
+nav li a {
+    color: #C1bFFF;
+    text-decoration: none;
+}
+
+.logo {
+    font-family: 'Playfair Display', sans-serif;
+    font-size: 3em;
+    color: #CF6DFC;
+    text-decoration: none;
+}
+
+.items a {
+    font-size: 1.1em;
+    color: #C1bFFF;
+    margin-left: 25px;
+    letter-spacing: 3px;
+}
+
+.items a:hover {
+    color: #CF6DFC;
+    text-decoration: none;
+}
+
+.active a {
+    text-decoration: underline;
+    text-decoration-color: #e1e0ff;
+}
+
+.banner {
+    max-width: 100%;
+    height: 300px;
+    background-image: url(images/vuur.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+a {
+    text-decoration: none;
+}
+
+footer {
+    background-color: #BDB96A;
+    color: #fdfbd4;
+    padding: 5px 0px;
+    text-align: center;
+    font-size: 1.0em;
+    letter-spacing: 3px;
+}
+
+footer p,
+a {
+    color: #fdfbd4;
+}
+
+footer a {
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1140px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.container h1 {
+    font-size: 3.3em;
+}
+
+.container-informatie {
+    max-width: 1140px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 21px;
+}
+
+.container a {
+    color: #7c7a47;
+}
+
+.container a :hover {
+    color: #BDB96A
+}
+
+.informatie {
+    width: 366px;
+    color: #4f7302;
+    text-decoration: none;
+    text-align: center;
+    margin: auto;
+}
+
+.informatie img {
+    width: 366px;
+    height: 206px;
+    margin: 20px, auto;
+    border-radius: 5px;
+    display: block;
+}
+
+.informatie :hover {
+    filter: brightness(75%);
+}
+
+.container-informatie {
+    display: grid;
+    grid-column-start: 1;
+    grid-column-end: 4;
+    grid-row-start: 1;
+    grid-row-end: 2;
+    grid-template-columns: 1fr 1fr 2fr;
+    gap: 1rem;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 1rem;
+    align-items: center;
+    text-align: center;
+}
+
+.informatie {
+    border-radius: 18px;
+    aspect-ratio: 5 / 4;
+    min-height: 0;
+    overflow: hidden;
+    display: column;
+    align-items: center;
+    justify-content: center;
+    color: #000000;
+    text-align: center;
+    padding: 1rem;
+    text-decoration: none #000000 0px;
+    background-color: #Bdb96a;
+}
+
+.informatie image :hover {
+    filter: brightness(75%);
+}
+
+.informatie p {
+    color: #fdfbd4;
+}
+
+.container_detail {
+    max-width: 1140px;
+    margin: 0px, auto;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    gap: 30px;
+}
+
+.introductie {
+    grid-column: 1/3;
+}
+
+.ingrediënten {
+    grid-row: 2/4;
+}

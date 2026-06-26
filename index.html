@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Homepagina van het bio-ethanol schoolproject. Ontdek ons onderzoek, de stappen van de bereiding, en de resultaten van bio-ethanol uit mandarijn.">
+  <meta name="keywords" content="bio-ethanol, mandarijn, schoolproject, meesterproef, chemie, experiment, onderzoek, resultaten, bereiding, over ons, conclusie, biobrandstof, fermentatie, gisting, veiligheid, laboratorium, datavisualisatie, projectpresentatie, duurzaamheid, proefopstelling">
+  <meta name="author" content="g3mBV">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#2ecc71">
+  <link rel="canonical" href="https://example.com/index.html">
+  <meta property="og:title" content="Home - Bio-ethanol Meesterproef | Mandarijn Experiment">
+  <meta property="og:description" content="Startpagina van ons bio-ethanol project met mandarijn: onderzoek, bereiding, resultaten en conclusies voor school.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/index.html">
+  <meta property="og:site_name" content="Meesterproef">
+  <meta property="og:locale" content="nl_NL">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Home - Bio-ethanol Meesterproef | Mandarijn Experiment">
+  <meta name="twitter:description" content="Leer hoe wij bio-ethanol uit mandarijn maken. Bekijk onderzoek, bereiding, resultaten en teaminformatie.">
+  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://w3.org viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍊</text></svg>">
+  <title>Home - Bio-ethanol Meesterproef | Mandarijn Project</title>
+  <meta name="google-site-verification" content="dkpoxqX3U9dstRT2QyaaFXYJEp5-pPPV3NxngQa6ikA" />
+</head>
+
+<body height=1700px>
+    <nav class="bovenbalk">
+      <a href="index.html" style="font-size: 5em; font-family: 'Playfair Display', sans-serif; " class="logo" >Meesterproef</a>
+        <div class="nav-links">
+          <a href="index.html" class="nav-item">Home</a>
+          <a href="onderzoek.html" class="nav-item">Onderzoek</a>
+          <a href="bereiding.html" class="nav-item">Bereiding</a>
+          <a href="over-ons.html" class="nav-item">Over ons</a>
+          <a href="resultaten.html" class="nav-item">Conclusie</a>
+       </div>
+    </nav>
+
+    <script>
+        window.addEventListener("scroll", function() {
+            const bovenbalk = document.querySelector('.bovenbalk');
+            const logo = document.querySelector('.logo');
+
+            if (window.scrollY > 50) {
+                bovenbalk.classList.add('ingekrompen');
+                logo.style.fontSize = '3em';
+            } else {
+                bovenbalk.classList.remove('ingekrompen');
+                logo.style.fontSize = '5em';
+            }
+        });
+    </script>
+
+    <h1 style="padding-top: 150px;">
+      Bio-ethanol    
+    </h1>
+
+    <div class="squircle">
+      Bij deze module hebben wij (meer over ons bij "over ons") onderzocht of wij bio-ethanol kunnen maken uit mandarijn. Ga met ons mee en ontdek wat je wel, en juist niet moet doen.
+    </div>
+
+<p>
+        <br>
+        <br>
+        <br>
+        <br>
+</p>
+
+    <div class="grid" >
+        <a class="grid-item" href="onderzoek.html">
+            <h2>Onderzoek</h2>
+        </a>
+        <a class="grid-item" href="bereiding.html">
+            <h2>Bereiding</h2>
+        </a>
+        <a class="grid-item" href="over-ons.html">
+            <h2>Over ons</h2>
+        </a>
+        <a class="grid-item" href="resultaten.html">
+            <h2>Conclusie</h2>
+        </a>
+    </div>
+
+    <div class="container" style="border-top-width: 5px; border-top-color: grey; border-top-style: solid;">
+        <h1>Bio-ethanol uit fruit</h1>
+        <p>Lorem Ipsum</p>
+    </div>
+    <div class="container">
+        <h2>Informatie</h2>
+    </div>
+    <div class="container-informatie">
+        <a class="informatie" href="#"><img src="mandarijn.png">
+        <h2>We beginnen met een mandarijn.</h2>
+        <p>Die snijden we in stukjes, <br> zodat de contactoppervlakte groter wordt.</p>
+        </a>
+        <a class="informatie" href="#"><img src="spul.png">
+        <h2>De opstelling voor het destilleren.</h2>
+        <p>De mandarijn, de balletjes en de water zitten bij elkaar. <br> Er zit een waterslot op die wel de koolstof doorlaat maar geen water.</p>
+        </a>
+        <a class="informatie" href="#"><img src="opstelling.png">
+        <h2>En dan beginnen we met Het destilleren.</h2>
+        <p>Hierbij scheiden we de alcohol van het water en mandarijnsap, <br> om de pure ethanol over te houden.</p>
+        </a>
+    </div>
+
+    <div class="onderbalk">
+        <p>
+            © 2026 Meesterproef. Alle rechten voorbehouden. <a href="mailto:diedj979@gmail.com">g3mBV</a>
+        </p>
+    </div>
+
+    <script>
+  // Zoek alle navigatielinks en het logo op
+  const navLinks = document.querySelectorAll('.nav-item, .logo');
+  const logo = document.querySelector('.logo');
+
+  navLinks.forEach(link => {
+    link.addEventListener('click', function(event) {
+      // Haal de link (URL) op waar de bezoeker heen wil
+      const doelLocatie = this.getAttribute('href');
+
+      // Als de link ergens heen gaat (en geen lege '#' is)
+      if (doelLocatie && doelLocatie !== '#') {
+        // 1. Stop tijdelijk het direct doorsturen naar de volgende pagina
+        event.preventDefault();
+
+        // 2. Voeg de CSS-klasse toe waardoor het logo gaat draaien
+        logo.classList.add('draai-logo');
+
+        // 3. Wacht tot de animatie klaar is (600 milliseconden = 0.6s) en ga dan pas door
+        setTimeout(() => {
+          window.location.href = doelLocatie;
+        }, 1000); 
+      }
+    });
+  });
+</script>
+
+<script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js')
+        .then(registration => {
+          console.log('Service Worker geregistreerd met scope:', registration.scope);
+        })
+        .catch(error => {
+          console.error('Service Worker registratie mislukt:', error);
+        });
+    }); // Het missende haakje ) is hier toegevoegd
+  }
+</script>
+
+</body>
+</html>
